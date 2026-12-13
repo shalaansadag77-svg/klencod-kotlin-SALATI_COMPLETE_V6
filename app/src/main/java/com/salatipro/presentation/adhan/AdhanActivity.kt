@@ -83,7 +83,7 @@ class AdhanActivity : ComponentActivity() {
                             )
                         }
                         scope.launch {
-                            app?.container?.settingsRepository?.updateSettings {
+                            app?.container?.settingsRepository?.update {
                                 it.copy(customAdhanVideoUri = uri.toString(), adhanVideoEnabled = true)
                             }
                         }
